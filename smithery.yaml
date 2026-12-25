@@ -1,0 +1,16 @@
+name: uai-b2a-hub
+displayName: Uai B2A Hub (Brazil MCP Server)
+description: Streamable HTTP MCP server exposing 6 Brazilian Business-to-Agent (B2A) tools — B2A Readiness Score, SEO/GEO Audit, PNCP Public Procurement Search, CNPJ Company Enrichment, Web-to-Markdown, and B2A Kit Generator.
+homepage: https://b2a.uaidigital.com
+transport:
+  type: streamable-http
+  url: https://b2a.uaidigital.com/mcp
+configSchema:
+  type: object
+  required:
+    - apiKey
+  properties:
+    apiKey:
+      type: string
+      title: Uai B2A API Key
+      description: Free API key with 25 credits available at https://b2a.uaidigital.com/#chave-gratis
