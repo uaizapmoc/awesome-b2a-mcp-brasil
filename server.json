@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.uaizapmoc/uai-b2a-hub",
+  "title": "Uai B2A Hub (Brazil MCP Server)",
+  "description": "Brazil B2A MCP server: B2A Score, SEO/GEO, PNCP tenders, CNPJ enrichment & Web-to-Markdown.",
+  "version": "1.0.0",
+  "websiteUrl": "https://b2a.uaidigital.com",
+  "repository": {
+    "url": "https://github.com/uaizapmoc/awesome-b2a-mcp-brasil",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://b2a.uaidigital.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Uai B2A API Key (get 25 free credits at https://b2a.uaidigital.com/#chave-gratis)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
