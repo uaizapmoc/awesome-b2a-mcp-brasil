@@ -71,6 +71,7 @@ Conheça a [**Implementação B2A Done-For-You da Uai Digital**](https://b2a.uai
 ## Endpoints de Descoberta do Uai B2A Hub
 
 - Apresentação Pública B2A Brasil (Gamma Deck): https://gamma.app/docs/B2A-Business-to-Agent-A-Nova-Fronteira-da-Internet-079hixlf4wknlpp
+- Apresentação Ponte B2A para ERPs sem API (Gamma Deck): https://gamma.app/docs/O-Maior-Gargalo-das-Empresas-Brasileiras-com-IA-cy6t5spovwcblmd
 - Ponte B2A (API & MCP para ERPs/PDVs sem API): https://b2a.uaidigital.com/ponte-api-sistemas
 - Combo Agente de Vendas (Empresas Locais + Extrator PDF MCP): https://b2a.uaidigital.com/b2a-prospeccao-empresas-pdf-mcp
 - LLMs.txt: https://b2a.uaidigital.com/llms.txt
